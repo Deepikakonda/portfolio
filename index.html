@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepika Konda - Full Stack Developer</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">DK</a>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contact Floating Button -->
+    <div class="floating-contact">
+        <a href="#contact" class="contact-btn tooltip" data-tooltip="Contact Me">
+            <i class="fas fa-envelope"></i>
+        </a>
+    </div>
+
+    <!-- Resume Download Button -->
+    <div class="resume-download">
+        <button class="resume-btn tooltip" data-tooltip="Download Resume" id="resumeBtn">
+            <i class="fas fa-download"></i>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-image">
+                <div class="placeholder">
+                    </div>
+            </div>
+            <h1>Deepika Konda</h1>
+            <p class="subtitle">
+                <span class="typing-text" id="typingText">Full-Stack Developer</span>
+            </p>
+            <p>Passionate about creating scalable web applications and optimizing cloud infrastructure. Currently pursuing MS in Computer Science at Clark University with 2.5+ years of professional experience.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-envelope"></i>
+                    Get In Touch
+                </a>
+                <a href="#projects" class="btn btn-secondary">
+                    <i class="fas fa-code"></i>
+                    View My Work
+                </a>
+                <button class="btn btn-outline" id="downloadResumeBtn">
+                    <i class="fas fa-file-download"></i>
+                    Download Resume
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="about-content">
+            <div class="about-image">
+                <div class="profile-img">
+                    <div class="img-content">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h3>MS Computer Science Student & Full-Stack Developer</h3>
+                <p>I'm currently pursuing my Master's in Computer Science at Clark University while working as a Full-Stack Developer Intern at Voulay LLC. With over 2.5 years of professional experience at Tata Consultancy Services, I specialize in cloud migration, DevOps, and full-stack development.</p>
+                <p>I'm passionate about building scalable applications, optimizing system performance, and implementing efficient CI/CD pipelines. My experience spans from frontend React applications to backend services and cloud infrastructure management.</p>
+                <p><strong>Awards:</strong> "Best MCM Employee" at TCS out of 85+ associates for delivering releases ahead of schedule and mentoring junior developers.</p>
+                <div class="contact-info-inline">
+                    <a href="mailto:deepikakonda89@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i> deepikakonda89@gmail.com
+                    </a>
+                    <a href="tel:774-525-7351" class="contact-link">
+                        <i class="fas fa-phone"></i> 774-525-7351
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">2.5+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">70%</div>
+                <div class="stat-label">Productivity Increase</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">30%</div>
+                <div class="stat-label">Deployment Time Reduced</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Products Managed</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3><i class="fas fa-laptop-code"></i> Frontend Development</h3>
+                <div class="skill-list">
+                    <span class="skill-tag">React.js</span>
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-server"></i> Backend Development</h3>
+                <div class="skill-list">
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">Spring Boot</span>
+                    <span class="skill-tag">Django</span>
+                    <span class="skill-tag">REST APIs</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-database"></i> Databases</h3>
+                <div class="skill-list">
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">Firebase</span>
+                    <span class="skill-tag">Firestore</span>
+                    <span class="skill-tag">CockroachDB</span>
+                    <span class="skill-tag">SQL</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
+                <div class="skill-list">
+                    <span class="skill-tag">Google Cloud</span>
+                    <span class="skill-tag">AWS</span>
+                    <span class="skill-tag">Kubernetes</span>
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">Jenkins</span>
+                    <span class="skill-tag">PCF</span>
+                </div>
+            </div>
+        </div>
+        <div class="contact-section-inline">
+            <p>Interested in my skills? <a href="#contact" class="inline-contact-btn">Let's connect!</a></p>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <h2 class="section-title">Professional <span class="gradient-text">Experience</span></h2>
+        <div class="experience-timeline">
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="experience-title">Full-stack Developer Intern</div>
+                        <div class="experience-company">Voulay LLC, Texas</div>
+                    </div>
+                    <div class="experience-date">Jun 2025 – Present</div>
+                </div>
+                <div class="experience-description">
+                    <ul>
+                        <li>Developed responsive admin interface using React.js and Firebase for Living Catalogue Discount Book, improving workflow efficiency by 60%</li>
+                        <li>Built full-stack admin dashboard with React.js and Node.js, integrating Firebase Authentication and Firestore for real-time data handling</li>
+                        <li>Increased administrative productivity by 70% while supporting over 500 product entries</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="experience-title">System Engineer</div>
+                        <div class="experience-company">Tata Consultancy Services, Pune</div>
+                    </div>
+                    <div class="experience-date">Jun 2021 – Dec 2023</div>
+                </div>
+                <div class="experience-description">
+                    <ul>
+                        <li>Led cloud migration from on-premise systems to GCP and PCF using Pub/Sub and CockroachDB, reducing infrastructure costs by 20%</li>
+                        <li>Implemented CI/CD pipelines using Jenkins and Spinnaker, reducing release time by 30%</li>
+                        <li>Converted legacy Ant-based builds to Maven, improving build success rate by 25%</li>
+                        <li>Awarded "Best MCM Employee" out of 85+ associates for delivering releases ahead of schedule</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="contact-section-inline">
+            <p>Want to know more about my experience? <a href="#contact" class="inline-contact-btn">Get in touch!</a></p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-title">Grab the Best Deals</div>
+                    <div class="project-subtitle">Price Comparison Platform</div>
+                </div>
+                <div class="project-content">
+                    <p class="project-description">
+                        Full-stack web application that helps students compare real-time prices across Amazon, BestBuy, and other e-commerce sites. Features smart deal filtering and reduced shopping time by 50%.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">HTML/CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">BeautifulSoup</span>
+                        <span class="tech-tag">Web Scraping</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="mailto:deepikakonda89@gmail.com?subject=GBD Project Inquiry" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i>
+                            Contact for Demo
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-info-circle"></i>
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <div class="project-title">Smart Waste Management</div>
+                    <div class="project-subtitle">Community Waste Tracking</div>
+                </div>
+                <div class="project-content">
+                    <p class="project-description">
+                        Full-stack system for streamlining community waste collection and recycling tracking. Features automated workflows, real-time scheduling, and improved operational efficiency by 50%.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">GitHub CI/CD</span>
+                        <span class="tech-tag">Render</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="mailto:deepikakonda89@gmail.com?subject=SMWS Project Inquiry" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i>
+                            Contact for Demo
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-info-circle"></i>
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="contact-section-inline">
+            <p>Interested in collaborating on a project? <a href="#contact" class="inline-contact-btn">Let's discuss!</a></p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Let's Connect!</h3>
+                <p>I'm always open to discussing new opportunities, interesting projects, or just having a chat about technology. Feel free to reach out!</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <a href="mailto:deepikakonda89@gmail.com">deepikakonda89@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Phone</strong>
+                            <a href="tel:774-525-7351">774-525-7351</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Location</strong>
+                            <span>Worcester, MA</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <strong>LinkedIn</strong>
+                            <a href="https://www.linkedin.com/in/deepika-konda/" target="_blank">Connect with me</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="mailto:deepikakonda89@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/deepika-konda/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/Deepikakonda" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="tel:774-525-7351" title="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+        <p>&copy; 2025 Deepika Konda. All rights reserved.</p>
+        <p>
+            <a href="mailto:deepikakonda89@gmail.com" style="color: var(--primary-color);">deepikakonda89@gmail.com</a> | 
+            <a href="tel:774-525-7351" style="color: var(--primary-color);">774-525-7351</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
